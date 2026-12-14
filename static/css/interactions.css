@@ -1,0 +1,257 @@
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:var(--surface-alt);
+}
+
+::-webkit-scrollbar-thumb{
+    background:var(--lime-strong);
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:var(--lime-strong);
+}
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+.hero-text,
+.hero-image,
+.about-card,
+.skill-card,
+.timeline-item,
+.contact-item{
+    animation:fadeUp .8s ease both;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .hero-text{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .hero-image img{
+        width:280px;
+        height:280px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        padding:20px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+        margin-top:20px;
+    }
+
+    .section{
+        padding:70px 8%;
+    }
+
+    .section-title{
+        font-size:2rem;
+    }
+
+    .hero{
+        padding-top:150px;
+    }
+
+    .hero h1{
+        font-size:2.4rem;
+    }
+
+    .hero h2{
+        font-size:1.1rem;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .timeline{
+        padding-left:20px;
+    }
+
+    .timeline::before{
+        left:8px;
+    }
+
+    .timeline-item::before{
+        left:-20px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .logo{
+        font-size:22px;
+    }
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+    .hero-image img{
+        width:220px;
+        height:220px;
+    }
+
+    .btn{
+        width:100%;
+        text-align:center;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        width:100%;
+    }
+
+}
+
+/* Active Navigation */
+
+.nav-links a.active{
+    color:var(--lime);
+}
+
+.nav-links a.active::after{
+    width:100%;
+}
+
+/* Sticky Navbar */
+
+.navbar.sticky{
+    background:var(--teal-950);
+    box-shadow:0 5px 20px rgba(6,47,47,.3);
+}
+
+/* Scroll Animation */
+
+.about-card,
+.skill-card,
+.timeline-item,
+.contact-item{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+    transition:all .8s ease;
+
+}
+
+.about-card.show,
+.skill-card.show,
+.timeline-item.show,
+.contact-item.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* Scroll-to-top Button */
+
+.top-btn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:50px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--lime);
+
+    color:var(--teal-950);
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(6,47,47,.2);
+
+}
+
+.top-btn:hover{
+
+    background:var(--teal-700);
+
+    color:var(--white);
+
+    transform:translateY(-5px);
+
+}
+
+.top-btn.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}

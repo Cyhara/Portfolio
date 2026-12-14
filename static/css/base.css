@@ -1,0 +1,85 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   THEME AND RESET
+=========================== */
+
+:root {
+    color-scheme: light;
+    --teal-950: #062f2f;
+    --teal-900: #073b3a;
+    --teal-800: #0b514d;
+    --teal-700: #0f6b61;
+    --lime: #d3f36b;
+    --lime-strong: #718d13;
+    --white: #ffffff;
+    --surface: #f7faf8;
+    --surface-alt: #eaf1ed;
+    --text: #173b38;
+    --muted: #526b67;
+    --border: #d5e1db;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--surface);
+    color:var(--text);
+    line-height:1.7;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+.section{
+    padding:90px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    color:var(--teal-950);
+    margin-bottom:60px;
+    position:relative;
+}
+
+.section-title::after{
+
+    content:"";
+
+    width:90px;
+
+    height:4px;
+
+    background:var(--lime-strong);
+
+    display:block;
+
+    margin:15px auto;
+
+    border-radius:20px;
+
+}
+
+.light{
+    background:var(--surface-alt);
+}
